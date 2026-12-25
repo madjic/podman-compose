@@ -1,0 +1,4 @@
+name: include-relative-paths
+
+include:
+  - sub/included.yaml

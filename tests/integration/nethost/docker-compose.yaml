@@ -1,0 +1,5 @@
+services:
+  web:
+    image: busybox
+    command: sleep 3600
+    network_mode: host

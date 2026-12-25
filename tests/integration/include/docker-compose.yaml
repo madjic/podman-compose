@@ -1,0 +1,5 @@
+version: '3.6'
+
+include:
+  - docker-compose_base.yaml
+  - docker-compose_extend.yaml
